@@ -1,0 +1,798 @@
+:root {
+    --bg-cream: #FFFDF7;
+    --ink-dark: #1E293B;
+    --white: #FFFFFF;
+
+    /* Palet Warna NewJeans Supernatural */
+    --blue-minji: #89CFF0;
+    --purple-hyein: #BDB2FF;
+    --pink-hanni: #FFADAD;
+    --green-haerin: #A8E6CF;
+    --gold-danielle: #FFD6A5;
+
+    /* Warna Dinamis Hero */
+    --active-hero: var(--purple-hyein);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-cream);
+    background-image: 
+        linear-gradient(to right, rgba(137, 207, 240, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(137, 207, 240, 0.25) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: var(--ink-dark);
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Atas */
+.top-banner {
+    background-color: var(--blue-minji);
+    border-bottom: 4px solid var(--ink-dark);
+    padding: 16px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.banner-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top-banner h1 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 16px;
+    color: var(--white);
+    text-shadow: 3px 3px 0px var(--ink-dark);
+}
+
+.pixel-bunny {
+    font-size: 24px;
+    background: var(--white);
+    border: 3px solid var(--ink-dark);
+    padding: 4px 6px;
+    box-shadow: 3px 3px 0px var(--ink-dark);
+}
+
+/* Tombol Ganti Tema */
+.theme-switcher {
+    display: flex;
+    gap: 8px;
+}
+
+.theme-btn {
+    width: 24px;
+    height: 24px;
+    border: 3px solid var(--ink-dark);
+    box-shadow: 2px 2px 0px var(--ink-dark);
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.theme-btn:hover { transform: scale(1.15); }
+.theme-btn.blue { background: var(--blue-minji); }
+.theme-btn.purple { background: var(--purple-hyein); }
+.theme-btn.pink { background: var(--pink-hanni); }
+.theme-btn.green { background: var(--green-haerin); }
+.theme-btn.gold { background: var(--gold-danielle); }
+
+/* Container Utama */
+.container {
+    width: 100%;
+    max-width: 960px;
+    margin: 32px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+/* Hero Card */
+.hero-card {
+    background-color: var(--active-hero);
+    border: 4px solid var(--ink-dark);
+    box-shadow: 8px 8px 0px var(--ink-dark);
+    padding: 28px;
+    margin-bottom: 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-text h2 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.hero-text .subtitle {
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.hero-text .role {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.avatar-frame {
+    width: 120px;
+    height: 120px;
+    background-color: var(--white);
+    border: 4px solid var(--ink-dark);
+    box-shadow: 5px 5px 0px var(--ink-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+}
+
+/* Grid Proyek */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+}
+
+.project-card {
+    border: 4px solid var(--ink-dark);
+    box-shadow: 8px 8px 0px var(--ink-dark);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-pink { background-color: var(--pink-hanni); }
+.card-green { background-color: var(--green-haerin); }
+
+.project-tag {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    background: var(--white);
+    border: 2px solid var(--ink-dark);
+    padding: 4px 8px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.card-header h3 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.project-preview {
+    background-color: var(--white);
+    border: 3px solid var(--ink-dark);
+    padding: 16px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.preview-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Badges */
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.badge {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    padding: 6px 10px;
+    border: 3px solid var(--ink-dark);
+    box-shadow: 3px 3px 0px var(--ink-dark);
+}
+
+.badge.blue { background-color: var(--blue-minji); }
+.badge.purple { background-color: var(--purple-hyein); }
+.badge.pink { background-color: var(--pink-hanni); }
+.badge.green { background-color: var(--green-haerin); }
+.badge.gold { background-color: var(--gold-danielle); }
+
+/* Tombol Pixel */
+.pixel-btn {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    color: var(--ink-dark);
+    text-decoration: none;
+    padding: 12px 16px;
+    border: 3px solid var(--ink-dark);
+    box-shadow: 4px 4px 0px var(--ink-dark);
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    transition: transform 0.1s ease;
+}
+
+.gold-btn { background-color: var(--gold-danielle); }
+.pink-btn { background-color: var(--pink-hanni); }
+.white-btn { background-color: var(--white); }
+
+.pixel-btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px var(--ink-dark);
+}
+
+.pixel-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px var(--ink-dark);
+}
+
+/* Modal Pop-up */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(30, 41, 59, 0.65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-box {
+    background: var(--white);
+    border: 4px solid var(--ink-dark);
+    box-shadow: 8px 8px 0px var(--ink-dark);
+    max-width: 500px;
+    width: 100%;
+    padding: 24px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--ink-dark);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+.modal-header h3 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 13px;
+}
+
+.close-btn {
+    background: var(--pink-hanni);
+    border: 3px solid var(--ink-dark);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.modal-tech {
+    margin-top: 16px;
+    padding: 10px;
+    background: var(--blue-minji);
+    border: 3px solid var(--ink-dark);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 4px solid var(--ink-dark);
+    background-color: var(--white);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+}
+
+/* Responsif HP */
+@media (max-width: 600px) {
+    .hero-card {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .social-links {
+        justify-content: center;
+    }
+    .top-banner {
+        justify-content: center;
+    }
+}
+/* =========================================
+   OPTIMASI TAMPILAN MOBILE (HP & TABLET)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Mencegah layar HP geser ke samping (horizontal scroll) */
+    html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* Header atas dibuat bertumpuk & rapi di tengah */
+    .top-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 14px 12px;
+        gap: 10px;
+    }
+
+    .top-banner h1 {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .pixel-bunny {
+        font-size: 18px;
+        padding: 2px 5px;
+    }
+
+    /* Ukuran tombol ganti warna dibuat lebih ramah sentuhan jari */
+    .theme-btn {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* Container & jarak tepi disesuaikan untuk layar kecil */
+    .container {
+        margin: 20px auto;
+        padding: 0 14px;
+    }
+
+    /* Hero Card (Profil) */
+    .hero-card {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 20px 16px;
+        gap: 16px;
+        box-shadow: 5px 5px 0px var(--ink-dark);
+    }
+
+    .avatar-frame {
+        width: 96px;
+        height: 96px;
+        font-size: 48px;
+    }
+
+    .hero-text h2 {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .hero-text .subtitle {
+        font-size: 20px;
+    }
+
+    .hero-text .role {
+        font-size: 18px;
+        margin-bottom: 14px;
+    }
+
+    .social-links {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Tombol melebar penuh di HP agar mudah diklik */
+    .social-links .pixel-btn,
+    .project-card .pixel-btn {
+        width: 100%;
+        font-size: 10px;
+        padding: 12px 10px;
+    }
+
+    /* Grid Proyek menjadi 1 kolom penuh ke bawah */
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-card {
+        padding: 18px 16px;
+        box-shadow: 5px 5px 0px var(--ink-dark);
+    }
+
+    .card-header h3 {
+        font-size: 12px;
+    }
+
+    /* Badge skill diperkecil sedikit agar muat sebaris */
+    .badge {
+        font-size: 8px;
+        padding: 5px 8px;
+    }
+
+    /* Pop-up Modal di HP */
+    .modal-box {
+        padding: 18px;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    .modal-header h3 {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    footer {
+        font-size: 8px;
+        line-height: 1.6;
+        padding: 16px 12px;
+    }
+}
+/* Styling untuk Foto Formal di Avatar */
+.avatar-frame {
+    width: 130px;
+    height: 150px;
+    background-color: var(--white);
+    border: 4px solid var(--ink-dark);
+    box-shadow: 5px 5px 0px var(--ink-dark);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formal-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Styling untuk Ikon Kelinci di Banner */
+.pixel-bunny-img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    background: var(--white);
+    border: 3px solid var(--ink-dark);
+    padding: 2px;
+    box-shadow: 3px 3px 0px var(--ink-dark);
+}
+
+/* Styling Bagian Galeri Stiker NewJeans PPG */
+.sticker-section {
+    background-color: var(--white);
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.sticker-desc {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 16px;
+    justify-items: center;
+}
+
+.sticker-item {
+    background: var(--bg-cream);
+    border: 3px solid var(--ink-dark);
+    padding: 8px;
+    box-shadow: 4px 4px 0px var(--ink-dark);
+    width: 100%;
+}
+
+.sticker-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 6px auto;
+}
+
+.sticker-item span {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    display: block;
+}
+
+/* Penyesuaian Responsif untuk HP */
+@media (max-width: 768px) {
+    .avatar-frame {
+        width: 100px;
+        height: 120px;
+        margin: 0 auto;
+    }
+    
+    .sticker-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+/* Styling Kartu Penjelasan Member PPG */
+.sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    justify-items: center;
+}
+
+.sticker-item {
+    background: var(--bg-cream);
+    border: 3px solid var(--ink-dark);
+    padding: 12px;
+    box-shadow: 4px 4px 0px var(--ink-dark);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.sticker-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.sticker-item .name {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.sticker-item .desc {
+    font-size: 16px;
+    line-height: 1.2;
+    color: #475569;
+}
+
+/* Widget Pemutar Musik BGM */
+.music-widget {
+    max-width: 960px;
+    margin: 0 auto 36px auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--white);
+    border: 4px solid var(--ink-dark);
+    box-shadow: 6px 6px 0px var(--ink-dark);
+}
+
+.music-info {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Responsif Mobile untuk Musik Widget & Grid Member */
+@media (max-width: 768px) {
+    .sticker-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .music-widget {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    .music-widget .pixel-btn {
+        width: 100%;
+    }
+}
+/* Variasi Warna Tombol Member PPG */
+.blue-btn { background-color: var(--blue-minji); }
+.purple-btn { background-color: var(--purple-hyein); }
+.green-btn { background-color: var(--green-haerin); }
+
+/* Penyesuaian ukuran tombol di dalam kartu stiker */
+.sticker-item .pixel-btn {
+    width: 100%;
+    font-size: 8px;
+    padding: 8px 4px;
+    margin-top: 10px;
+}
+/* Styling Menu Utama (Landing Screen) */
+.landing-screen {
+    position: fixed;
+    inset: 0;
+    background-color: var(--bg-cream);
+    background-image: 
+        linear-gradient(to right, rgba(137, 207, 240, 0.3) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(137, 207, 240, 0.3) 1px, transparent 1px);
+    background-size: 28px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    padding: 20px;
+}
+
+.landing-box {
+    background-color: var(--white);
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+    padding: 32px 24px;
+}
+
+.landing-bunny {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    background: var(--blue-minji);
+    border: 3px solid var(--ink-dark);
+    padding: 6px;
+    box-shadow: 4px 4px 0px var(--ink-dark);
+    margin-bottom: 16px;
+}
+
+.landing-box h1 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.landing-sub {
+    font-size: 20px;
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.landing-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.landing-buttons .pixel-btn {
+    width: 100%;
+    font-size: 10px;
+    padding: 14px;
+}
+
+.landing-hint {
+    font-size: 16px;
+    color: #64748b;
+}
+
+/* Kelas untuk Menyembunyikan/Menampilkan Portofolio */
+.portfolio-hidden {
+    display: none;
+}
+
+.portfolio-visible {
+    display: block;
+}
+
+/* Copyright tambahan di footer */
+footer .copyright-sub {
+    font-size: 8px;
+    margin-top: 6px;
+    color: #64748b;
+}
+/* Layout Samping (Sidebar Foto di Layar Lebar/Laptop) */
+.main-layout-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.main-content-area {
+    flex: 1;
+    max-width: 960px;
+}
+
+.side-sidebar {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar-sticker {
+    background-color: var(--white);
+    border: 3px solid var(--ink-dark);
+    box-shadow: 4px 4px 0px var(--ink-dark);
+    padding: 8px;
+    text-align: center;
+}
+
+.sidebar-sticker img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;       
+    background-color: var(--bg-cream); 
+    border: 2px solid var(--ink-dark);
+    margin-bottom: 6px;
+}
+
+.sidebar-tag {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 8px;
+    display: block;
+}
+
+/* Hiasan Foto di Samping Menu Utama (Landing Screen) */
+.landing-side-photos {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.landing-side-photos.left { left: 40px; }
+.landing-side-photos.right { right: 40px; }
+
+.landing-side-photos img {
+    width: 120px;
+    height: 140px;
+    object-fit: cover;
+    border: 3px solid var(--ink-dark);
+    box-shadow: 4px 4px 0px var(--ink-dark);
+    background: var(--white);
+}
+
+/* Sembunyikan sidebar samping di layar HP agar tidak berantakan */
+@media (max-width: 1100px) {
+    .side-sidebar, .landing-side-photos {
+        display: none;
+    }
+}
+/* Styling Bagian Tentang Saya (About Me) */
+.about-section {
+    background-color: var(--gold-danielle);
+    margin-bottom: 36px;
+}
+
+.about-section h2 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.about-text {
+    background-color: var(--white);
+    border: 3px solid var(--ink-dark);
+    padding: 16px 20px;
+    font-size: 22px;
+    line-height: 1.5;
+    box-shadow: 4px 4px 0px var(--ink-dark);
+}
+
+@media (max-width: 768px) {
+    .about-section h2 {
+        font-size: 13px;
+    }
+    .about-text {
+        font-size: 19px;
+        padding: 14px;
+    }
+}

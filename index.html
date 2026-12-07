@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dani Priyanto // Portfolio</title>
+    <!-- Font Pixel dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. MENU UTAMA (LANDING SCREEN) DENGAN HIASAN FOTO DI SAMPINGNYA -->
+    <div id="landingMenu" class="landing-screen">
+        <!-- Dekorasi Foto Kiri -->
+        <div class="landing-side-photos left">
+            <img src="assets/minji2.jpg" alt="Minji">
+            <img src="assets/hanni2.jpg" alt="Hanni">
+        </div>
+
+        <div class="landing-box pixel-card">
+            <img src="assets/bunny.jpg" alt="Bunny Icon" class="landing-bunny">
+            <h1>DANI PRIYANTO</h1>
+            <p class="landing-sub">RETRO PIXEL PORTFOLIO // XI TJKT 1</p>
+            <div class="landing-buttons">
+                <button id="startBtn" class="pixel-btn pink-btn">START PORTFOLIO 🚀</button>
+                <button id="startMusicBtn" class="pixel-btn gold-btn">START WITH MUSIC 🎶</button>
+            </div>
+            <p class="landing-hint">Pilih salah satu untuk masuk!</p>
+        </div>
+
+        <!-- Dekorasi Foto Kanan -->
+        <div class="landing-side-photos right">
+            <img src="assets/haerin2.jpg" alt="Haerin">
+            <img src="assets/danielle2.jpg" alt="Danielle">
+        </div>
+    </div>
+
+    <!-- 2. HALAMAN UTAMA PORTOFOLIO DENGAN SIDEBAR FOTO -->
+    <div id="portfolioContent" class="portfolio-hidden">
+        <div class="main-layout-wrapper">
+            
+            <!-- Samping Kiri: Sidebar Foto Member -->
+            <aside class="side-sidebar left-sidebar">
+                <div class="sidebar-sticker"><img src="assets/minji2.jpg" alt="Minji"><span class="sidebar-tag">MINJI</span></div>
+                <div class="sidebar-sticker"><img src="assets/hanni2.jpg" alt="Hanni"><span class="sidebar-tag">HANNI</span></div>
+                <div class="sidebar-sticker"><img src="assets/haerin2.jpg" alt="Haerin"><span class="sidebar-tag">HAERIN</span></div>
+            </aside>
+
+            <!-- Bagian Utama Portofolio -->
+            <div class="main-content-area">
+                <!-- Top Banner -->
+                <header class="top-banner">
+                    <div class="banner-content">
+                        <img src="assets/bunny.jpg" alt="Bunny Icon" class="pixel-bunny-img">
+                        <h1>DANI PRIYANTO // PORTFOLIO</h1>
+                        <img src="assets/bunny.jpg" alt="Bunny Icon" class="pixel-bunny-img">
+                    </div>
+                    <div class="theme-switcher">
+                        <button class="theme-btn blue" data-theme="blue" title="Tema Minji (Blue)"></button>
+                        <button class="theme-btn purple" data-theme="purple" title="Tema Hyein (Purple)"></button>
+                        <button class="theme-btn pink" data-theme="pink" title="Tema Hanni (Pink)"></button>
+                        <button class="theme-btn green" data-theme="green" title="Tema Haerin (Green)"></button>
+                        <button class="theme-btn gold" data-theme="gold" title="Tema Danielle (Gold)"></button>
+                    </div>
+                </header>
+
+                <main class="container">
+                    <!-- Hero / Profil Box -->
+                    <section class="hero-card" id="heroBox">
+                        <div class="hero-text">
+                            <h2>👋 HALO, AKU DANI!</h2>
+                            <p class="subtitle">XI TJKT 1 — SMK NEGERI 1 KOTA BLITAR</p>
+                            <p class="role">WEB DEVELOPER & JUNIOR NETWORK ENGINEER</p>
+                            <div class="social-links">
+                                <a href="https://www.instagram.com/dani_amirrr" target="_blank" class="pixel-btn pink-btn">IG: @dani_amirrr</a>
+                                <a href="https://github.com" target="_blank" class="pixel-btn white-btn">GITHUB</a>
+                            </div>
+                        </div>
+                        <div class="hero-avatar">
+                            <div class="avatar-frame">
+                                <img src="assets/foto formal.jpeg" alt="Foto Formal Dani Priyanto" class="formal-photo">
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Bagian Tentang Saya (About Me) -->
+        <section class="pixel-card about-section">
+            <h2>> TENTANG SAYA</h2>
+            <p class="about-text">
+                Saya Dani Siswa SMKN 1 Kota Blitar dari jurusan TKJ 1 Hobi saya bermain game dan nge-gym asal saya dari kota Sidoarjo, saya jago dalam permainan game Valorant, PUBG, dan Mobile Legend sedikit. Mimpi saya adalah membuat game dan dapat dikenal banyak orang karena game saya.
+            </p>
+        </section>
+
+                    <!-- Galeri Karakter NewJeans x PPG -->
+                    <section class="pixel-card sticker-section">
+                        <h2>> NEWJEANS x PPG VIBES</h2>
+                        <p class="sticker-desc">Klik tombol di bawah pada setiap karakter untuk melihat penjelasan lengkap!</p>
+                        <div class="sticker-grid">
+                            <div class="sticker-item">
+                                <img src="assets/Minji.jpg" alt="Minji">
+                                <span class="name">MINJI</span>
+                                <button class="pixel-btn blue-btn detail-btn" data-title="MINJI // NEWJEANS x PPG" data-desc="Leader yang berkarisma dan ikonik. Dikenal dengan kepemimpinannya yang tenang, tegas, serta gaya visual chic bernuansa biru langit yang elegan." data-tech="Karakter: Minji (Powerpuff Girls Version) | Vibe: Chic & Charismatic">LIHAT DETAIL ></button>
+                            </div>
+                            <div class="sticker-item">
+                                <img src="assets/Hanni.jpg" alt="Hanni">
+                                <span class="name">HANNI</span>
+                                <button class="pixel-btn pink-btn detail-btn" data-title="HANNI // NEWJEANS x PPG" data-desc="Vokalis yang ceria dan penuh energi. Memiliki ekspresi yang hidup dan selalu membawa kehangatan lewat senyuman manis berbalut aksen pink." data-tech="Karakter: Hanni (Powerpuff Girls Version) | Vibe: Energetic & Sweet">LIHAT DETAIL ></button>
+                            </div>
+                            <div class="sticker-item">
+                                <img src="assets/Haerin.jpg" alt="Haerin">
+                                <span class="name">HAERIN</span>
+                                <button class="pixel-btn green-btn detail-btn" data-title="HAERIN // NEWJEANS x PPG" data-desc="Si kucing misterius yang tenang dan memukau. Karakternya dikenal punya tatapan tajam yang unik dengan nuansa hijau pastel yang santai." data-tech="Karakter: Haerin (Powerpuff Girls Version) | Vibe: Calm & Mysterious">LIHAT DETAIL ></button>
+                            </div>
+                            <div class="sticker-item">
+                                <img src="assets/Hyein.jpg" alt="Hyein">
+                                <span class="name">HYEIN</span>
+                                <button class="pixel-btn purple-btn detail-btn" data-title="HYEIN // NEWJEANS x PPG" data-desc="Maknae (member termuda) dengan postur tinggi dan berpenampilan penuh gaya. Memancarkan pesona unik berbalut warna ungu pastel." data-tech="Karakter: Hyein (Powerpuff Girls Version) | Vibe: Trendy & Unique">LIHAT DETAIL ></button>
+                            </div>
+                            <div class="sticker-item">
+                                <img src="assets/Danielle.jpg" alt="Danielle">
+                                <span class="name">DANIELLE</span>
+                                <button class="pixel-btn gold-btn detail-btn" data-title="DANIELLE // NEWJEANS x PPG" data-desc="Gadis ceria berenergi matahari (sunshine) yang selalu ceria. Karakternya memberikan kesan hangat dan bersemangat dengan sentuhan warna gold." data-tech="Karakter: Danielle (Powerpuff Girls Version) | Vibe: Bright & Sunshine">LIHAT DETAIL ></button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Grid Proyek -->
+                    <section class="projects-grid">
+                        <article class="project-card card-pink">
+                            <div class="card-header">
+                                <span class="project-tag">PROJECT A</span>
+                                <h3>APLIKASI KASIR // SMKN 1</h3>
+                            </div>
+                            <div class="project-preview">
+                                <span class="preview-icon">🧾💻</span>
+                                <p>Sistem kasir berbasis web dengan perhitungan otomatis & diskon bertingkat.</p>
+                            </div>
+                            <div class="badge-group">
+                                <span class="badge blue">HTML & CSS</span>
+                                <span class="badge gold">JavaScript</span>
+                                <span class="badge green">MariaDB</span>
+                            </div>
+                            <button class="pixel-btn gold-btn detail-btn" data-title="APLIKASI KASIR // SMKN 1" data-desc="Aplikasi kasir berbasis web yang dibangun untuk proyek sekolah dengan fitur hitung subtotal otomatis, sistem diskon bertingkat, serta manipulasi DOM interaktif." data-tech="HTML5, CSS3, JavaScript, MariaDB">LIHAT DETAIL ></button>
+                        </article>
+
+                        <article class="project-card card-green">
+                            <div class="card-header">
+                                <span class="project-tag">PROJECT B</span>
+                                <h3>KAS KELAS TJKT 1 & LAB JARINGAN</h3>
+                            </div>
+                            <div class="project-preview">
+                                <span class="preview-icon">🌐💳</span>
+                                <p>Aplikasi PWA pencatat kas kelas offline & simulasi VLAN/Routing enterprise.</p>
+                            </div>
+                            <div class="badge-group">
+                                <span class="badge purple">UI/UX Pixel</span>
+                                <span class="badge blue">Cisco Packet Tracer</span>
+                                <span class="badge pink">MikroTik</span>
+                            </div>
+                            <button class="pixel-btn gold-btn detail-btn" data-title="KAS KELAS TJKT 1 & LAB JARINGAN" data-desc="Pengembangan web app pencatatan kas kelas XI TJKT 1 berbasis LocalStorage agar berjalan offline, sekaligus konfigurasi routing statis, VLAN, dan manajemen bandwidth menggunakan Cisco Packet Tracer dan MikroTik WinBox." data-tech="PWA, LocalStorage, Cisco Packet Tracer, MikroTik">LIHAT DETAIL ></button>
+                        </article>
+                    </section>
+                </main>
+
+                <!-- Widget Musik BGM -->
+                <div class="music-widget pixel-card">
+                    <div class="music-info">
+                        <span>🎵 BGM: NewJeans - Supernatural</span>
+                    </div>
+                    <button id="musicToggleBtn" class="pixel-btn pink-btn">PAUSE MUSIC ⏸</button>
+                    <audio id="bgmAudio" loop>
+                        <source src="assets/supernatural.mp3" type="audio/mpeg">
+                        Browser kamu tidak mendukung audio.
+                    </audio>
+                </div>
+
+                <!-- Footer -->
+                <footer>
+                    <p>© 2026 DANI PRIYANTO • ALL RIGHTS RESERVED • BUILT WITH PIXEL & PASTEL VIBES</p>
+                    <p class="copyright-sub">Inspirasi Musik: "Supernatural" oleh ADOR / NewJeans</p>
+                </footer>
+            </div>
+
+            <!-- Samping Kanan: Sidebar Foto Member -->
+            <aside class="side-sidebar right-sidebar">
+                <div class="sidebar-sticker"><img src="assets/danielle2.jpg" alt="Danielle"><span class="sidebar-tag">DANIELLE</span></div>
+                <div class="sidebar-sticker"><img src="assets/hyein2.jpg" alt="Hyein"><span class="sidebar-tag">HYEIN</span></div>
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- Modal Pop-up Detail Proyek -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="modalTitle">JUDUL PROYEK</h3>
+                <button class="close-btn" id="closeModal">X</button>
+            </div>
+            <div class="modal-body">
+                <p id="modalDesc">Deskripsi proyek akan muncul di sini.</p>
+                <div class="modal-tech">
+                    <strong>Tech Stack:</strong> <span id="modalTech"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
