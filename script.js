@@ -51,7 +51,7 @@ const themeColors = {
 };
 
 const themeButtons = document.querySelectorAll('.theme-btn');
-const heroBox = document.getElementById('heroBox');
+const heroBox = document.getElementById('home');
 
 themeButtons.forEach(btn => {
     btn.addEventListener('click', () => {
