@@ -796,3 +796,155 @@ footer .copyright-sub {
         padding: 14px;
     }
 }
+/* Pastikan kotak menu utama berada di lapisan paling depan di atas karakter melayang */
+.landing-box {
+    position: relative;
+    z-index: 10;
+}
+
+/* Styling Dasar Karakter PPG Melayang */
+.floating-ppg {
+    position: absolute;
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    z-index: 5;
+    pointer-events: none; /* Agar tidak menghalangi klik mouse/jari ke tombol */
+    filter: drop-shadow(3px 3px 0px var(--ink-dark));
+    animation: floatPpg 3s ease-in-out infinite;
+}
+
+/* Penempatan Posisi & Kecepatan Melayang Tiap Member */
+.ppg-1 { /* Minji - Kiri Atas */
+    top: 12%;
+    left: 22%;
+    animation-duration: 3.2s;
+}
+
+.ppg-2 { /* Hanni - Kanan Atas */
+    top: 15%;
+    right: 22%;
+    animation-duration: 2.8s;
+    animation-delay: 0.4s;
+}
+
+.ppg-3 { /* Haerin - Kiri Bawah */
+    bottom: 14%;
+    left: 24%;
+    animation-duration: 3.5s;
+    animation-delay: 0.8s;
+}
+
+.ppg-4 { /* Hyein - Kanan Bawah */
+    bottom: 16%;
+    right: 23%;
+    animation-duration: 3s;
+    animation-delay: 0.2s;
+}
+
+.ppg-5 { /* Danielle - Tengah Atas */
+    top: 6%;
+    left: 48%;
+    animation-duration: 2.6s;
+    animation-delay: 0.6s;
+}
+
+/* Keyframes Animasi Melayang Naik-Turun + Sedikit Miring */
+@keyframes floatPpg {
+    0%, 100% {
+        transform: translateY(0px) rotate(-4deg);
+    }
+    50% {
+        transform: translateY(-16px) rotate(4deg);
+    }
+}
+
+/* Penyesuaian Posisi & Ukuran Karakter Melayang di Layar HP */
+@media (max-width: 768px) {
+    .floating-ppg {
+        width: 52px;
+        height: 52px;
+    }
+    .ppg-1 { top: 8%; left: 6%; }
+    .ppg-2 { top: 8%; right: 6%; }
+    .ppg-3 { bottom: 8%; left: 8%; }
+    .ppg-4 { bottom: 8%; right: 8%; }
+    .ppg-5 { top: 4%; left: 43%; }
+}
+/* Smooth Scroll untuk Navigasi */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar Bootstrap Gaya Pixel */
+.brand-title {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 13px;
+    color: var(--white);
+    text-shadow: 2px 2px 0px var(--ink-dark);
+}
+
+.pixel-nav-link {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    color: var(--ink-dark) !important;
+    background: var(--white);
+    border: 2px solid var(--ink-dark);
+    padding: 6px 10px !important;
+    box-shadow: 2px 2px 0px var(--ink-dark);
+}
+
+.pixel-nav-link:hover {
+    background: var(--gold-danielle);
+}
+
+.pixel-toggler {
+    border: 3px solid var(--ink-dark);
+    background-color: var(--white);
+    border-radius: 0;
+}
+
+/* Section Skill & Progress Bar Pixel */
+.skill-box {
+    background-color: var(--bg-cream);
+    border: 3px solid var(--ink-dark);
+    box-shadow: 4px 4px 0px var(--ink-dark);
+}
+
+.skill-box h3, .sub-heading {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.pixel-progress {
+    height: 22px;
+    border: 3px solid var(--ink-dark);
+    border-radius: 0;
+    background-color: var(--white);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+}
+
+/* Section Contact & Input Pixel */
+.contact-section {
+    background-color: var(--blue-minji);
+}
+
+.pixel-input {
+    border: 3px solid var(--ink-dark) !important;
+    border-radius: 0 !important;
+    box-shadow: 3px 3px 0px var(--ink-dark);
+    font-family: 'VT323', monospace;
+    font-size: 20px;
+}
+
+/* Perbaikan Foto Sidebar agar Hyein Tidak Terpotong */
+.sidebar-sticker img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    background-color: var(--bg-cream);
+    border: 2px solid var(--ink-dark);
+    margin-bottom: 6px;
+}
