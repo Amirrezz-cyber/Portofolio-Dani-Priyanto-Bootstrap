@@ -105,3 +105,32 @@ if (musicToggleBtn && bgmAudio) {
         playPixelBeep(700);
     });
 }
+// --- 6. FITUR FILTER PROJECT ---
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectItems = document.querySelectorAll('.project-item');
+
+filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        playPixelBeep(600);
+        const filter = btn.getAttribute('data-filter');
+
+        projectItems.forEach(item => {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    });
+});
+
+// --- 7. SIMULASI KIRIM PESAN CONTACT ---
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        playPixelBeep(800);
+        alert("Terima kasih! Pesanmu berhasil terkirim ke Dani Priyanto.");
+        contactForm.reset();
+    });
+}
